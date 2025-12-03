@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GWA Calculator</title>
+    <link rel="stylesheet" href="index.html">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <style>
+        body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background: #F5EEDC;
+        color: #3E3E3E;
+    }
+
+    nav {
+        background: #6B4F4F;
+        padding: 12px;
+        display: flex;
+        gap: 15px;
+    }
+
+    nav a {
+        color: #F5EEDC;
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+    nav a:hover {
+        text-decoration: underline;
+    }
+
+    .container {
+        max-width: 600px;
+        margin: 30px auto;
+        padding: 20px;
+        background: #FFF8EE;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        border-radius: 8px;
+    }
+
+    input, button {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0;
+        box-sizing: border-box;
+        font-size: 14px;
+    }
+
+    button {
+        cursor: pointer;
+        border: 0;
+        background: #4A90E2;
+        color: white;
+        border-radius: 4px;
+        font-size: 15px;
+        font-weight: 600;
+    }
+
+    button:hover {
+        background: #3F7BC0;
+    }
+
+    button:active {
+        transform: translateY(1px);
+    }
+
+    pre, #result {
+        background: #F2E9D8;
+        padding: 12px;
+        border-radius: 6px;
+        white-space: pre-wrap;
+        margin-top: 12px;
+    }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="gwa.html">GWA</a>
+    <a href="clubs.html">Clubs</a>
+</nav>
+
+<div class="container">
+    <h2>Student Grade Calculator</h2>
+
+    <form>
+        <input type="text" id="inputText" placeholder="Full name">
+
+        <input type="number" id="inputMathGrade" placeholder="Math grade">
+        <input type="number" id="inputScienceGrade" placeholder="Science grade">
+        <input type="number" id="inputEnglishGrade" placeholder="English grade">
+        <input type="number" id="inputSocialStudiesGrade" placeholder="Social Studies grade">
+        <input type="number" id="inputMusicGrade" placeholder="Music grade">
+        <input type="number" id="inputPEGrade" placeholder="PE grade">
+
+        <button type="button" py-click="getting_gwa">Submit</button>
+    </form>
+
+    <div id="result"></div>
+</div>
+
+<py-script src="gwa.py"></py-script>
+
+</body>
+</html>
